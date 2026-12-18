@@ -3,3 +3,4 @@ build/
 *.keystore
 *.apk
 .DS_Store
+.venv/
